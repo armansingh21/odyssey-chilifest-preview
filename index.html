@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c3148">
+  <meta name="description" content="ACE x ABB at Chilifest 2027. The Odyssey, April 16 and 17. Presale tickets are on sale now.">
+  <title>The Odyssey | ACE x ABB Chilifest 2027</title>
+  <link rel="canonical" href="https://odysseychilifest.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://odysseychilifest.com/">
+  <meta property="og:title" content="The Odyssey | ACE x ABB Chilifest 2027">
+  <meta property="og:description" content="April 16 and 17, 2027. Presale tickets are on sale now.">
+  <meta property="og:image" content="https://odysseychilifest.com/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c3148'/%3E%3Cpath d='M8 6h16q-3 8 0 14H8q3-6 0-14z' fill='%23c2421f'/%3E%3Cpath d='M4 22h24q-3 5-8 5h-8q-5 0-8-5z' fill='%23f6fafa'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="media/odyssey-reel-poster.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Background film: one fixed layer behind the whole page. site.js picks the file (landscape or portrait), and handles pause, sound and reduced motion. -->
+  <div class="film" aria-hidden="true">
+    <video class="film-video" muted loop playsinline preload="none" poster="media/odyssey-still.jpg"
+           data-poster-playing="media/odyssey-reel-poster.jpg"></video>
+    <div class="film-shade"></div>
+  </div>
+
+  <header class="header" id="top">
+    <a class="wordmark" href="#home" aria-label="The Odyssey, back to top">The Odyssey</a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#tickets">Tickets</a>
+      <a href="#merch">Merch</a>
+      <a href="#jaws">Jaws 2026</a>
+    </nav>
+    <button class="sound-toggle" type="button" aria-pressed="false" hidden>
+      <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="sound-label">Sound off</span>
+    </button>
+    <a class="button button-small header-ticket" href="https://buytickets.at/odysseychilifest2027/2559693">Buy tickets</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation"><span></span><span></span></button>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+    <a href="#tickets">Tickets</a>
+    <a href="#merch">Merch</a>
+    <a href="#jaws">Jaws 2026</a>
+  </nav>
+
+  <main id="main">
+    <section class="hero window" id="home" aria-labelledby="hero-title">
+      <p class="hero-org">ACE x ABB, Chilifest 2027</p>
+      <h1 id="hero-title" class="display"><span>The</span> <span>Odyssey</span></h1>
+      <div class="hero-foot">
+        <p class="hero-date">April 16 and 17, 2027</p>
+        <div class="hero-actions">
+          <a class="button" href="https://buytickets.at/odysseychilifest2027/2559693">Buy tickets</a>
+          <a class="button button-ghost" href="#merch">Merch</a>
+        </div>
+        <button class="film-toggle" type="button" aria-pressed="false" hidden>
+          <span class="film-toggle-icon" aria-hidden="true"></span><span class="film-toggle-label">Pause film</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="tickets" id="tickets" aria-labelledby="tickets-title">
+      <p class="display ticket-date"><span>April</span> <span class="ticket-days">16 &amp; 17</span></p>
+      <div class="ticket-action">
+        <h2 id="tickets-title" class="display">Tickets</h2>
+        <p>Presale is on now for guys and ladies. Grab your tickets and come sail with us.</p>
+        <a class="button button-large" href="https://buytickets.at/odysseychilifest2027/2559693">Buy tickets</a>
+        <p class="small">Checkout is on Ticket Tailor.</p>
+      </div>
+    </section>
+
+    <section class="merch-section" id="merch" aria-labelledby="merch-title">
+      <div class="merch-copy">
+        <h2 id="merch-title" class="display">Merch</h2>
+        <p class="display merch-soon">Coming soon</p>
+        <p>The 2027 shirt is still being designed. The design and sizes will be posted here.</p>
+      </div>
+      <figure class="merch-photo">
+        <img src="photos/jaws-shirt.webp" width="1000" height="1216" loading="lazy" alt="Back of the 2026 ACE x ABB Jaws shirt, with a blue shark and red lettering">
+        <figcaption>The 2026 shirt</figcaption>
+      </figure>
+    </section>
+
+    <!-- Second window onto the film -->
+    <section class="interlude window" aria-label="Quote from The Odyssey">
+      <figure>
+        <blockquote class="display">“One man’s idea. One man’s trick to break Zeus’s law forever.”</blockquote>
+        <figcaption>Odysseus, <cite>The Odyssey</cite></figcaption>
+      </figure>
+    </section>
+
+    <!-- DAY 1 photos from Chilifest 2026. Each tile opens the full photo. -->
+    <section class="last-year" id="jaws" aria-labelledby="last-year-title">
+      <div class="last-year-head">
+        <h2 id="last-year-title" class="display">In 2026 we built Jaws</h2>
+        <p>Photos from day one. In 2027 it’s The Odyssey.</p>
+      </div>
+      <div class="wall">
+          <button class="tile tile-tall" type="button" data-full="photos/day1-21.webp"><img src="photos/day1-21.webp" width="2000" height="1333" loading="lazy" alt="Someone in a tan cap and Jaws tank finishing a Twisted Tea"></button>
+          <button class="tile tile-x2" type="button" data-full="photos/day1-26.webp"><img src="photos/day1-26.webp" width="2000" height="1333" loading="lazy" alt="A big group in the mud with their arms up in front of the Jaws build"></button>
+          <button class="tile" type="button" data-full="photos/day1-25.webp"><img src="photos/day1-25-s.webp" width="1000" height="667" loading="lazy" alt="Crowd with their hands in the air"></button>
+          <button class="tile" type="button" data-full="photos/day1-15.webp"><img src="photos/day1-15-s.webp" width="1000" height="667" loading="lazy" alt="Two people raising their drinks over the railing"></button>
+          <button class="tile" type="button" data-full="photos/day1-11.webp"><img src="photos/day1-11-s.webp" width="1000" height="667" loading="lazy" alt="DJ in the lifeguard booth with the shark tower behind"></button>
+          <button class="tile" type="button" data-full="photos/day1-20.webp"><img src="photos/day1-20-s.webp" width="1000" height="667" loading="lazy" alt="Two guys in Jaws shirts pointing at the camera"></button>
+          <button class="tile tile-x2" type="button" data-full="photos/day1-22.webp"><img src="photos/day1-22.webp" width="2000" height="1333" loading="lazy" alt="The whole crowd packed into the build, seen from above"></button>
+          <button class="tile" type="button" data-full="photos/day1-23.webp"><img src="photos/day1-23-s.webp" width="1000" height="667" loading="lazy" alt="Four friends posing in front of the packed upper deck"></button>
+          <button class="tile" type="button" data-full="photos/day1-27.webp"><img src="photos/day1-27-s.webp" width="1000" height="667" loading="lazy" alt="People dancing in the crowd"></button>
+          <button class="tile" type="button" data-full="photos/day1-17.webp"><img src="photos/day1-17-s.webp" width="1000" height="667" loading="lazy" alt="Friends taking a selfie on the upper deck"></button>
+          <button class="tile" type="button" data-full="photos/day1-05.webp"><img src="photos/day1-05-s.webp" width="1000" height="667" loading="lazy" alt="Six friends in the mud looking up at the camera"></button>
+          <button class="tile" type="button" data-full="photos/day1-19.webp"><img src="photos/day1-19-s.webp" width="1000" height="667" loading="lazy" alt="A group lined up below the packed upper deck"></button>
+          <button class="tile" type="button" data-full="photos/day1-07.webp"><img src="photos/day1-07-s.webp" width="1000" height="667" loading="lazy" alt="Someone finishing a can"></button>
+      </div>
+    </section>
+
+    <!-- Third window onto the film -->
+    <section class="interlude window" aria-label="Quote from The Odyssey">
+      <figure>
+        <blockquote class="display">“No one could stand between my men and home. Not even me.”</blockquote>
+        <figcaption>Odysseus, <cite>The Odyssey</cite></figcaption>
+      </figure>
+    </section>
+
+    <footer class="footer">
+      <p class="display footer-title">The Odyssey</p>
+      <a class="button button-large" href="https://buytickets.at/odysseychilifest2027/2559693">Buy tickets</a>
+      <div class="footer-bottom">
+        <p>ACE x ABB, Chilifest 2027. 2026 photos by Ryan Rodriguez.</p>
+        <p>Independent event. Not affiliated with any film studio.</p>
+      </div>
+    </footer>
+  </main>
+
+  <dialog class="lightbox" aria-label="Photo viewer">
+    <img alt="">
+    <button class="lb-close" type="button">Close</button>
+    <button class="lb-prev" type="button">Previous</button>
+    <button class="lb-next" type="button">Next</button>
+  </dialog>
+
+  <div class="mobile-ticket">
+    <span>April 16 &amp; 17<small>ACE x ABB, Chilifest 2027</small></span>
+    <a class="button button-small" href="https://buytickets.at/odysseychilifest2027/2559693">Buy tickets</a>
+  </div>
+</body>
+</html>
